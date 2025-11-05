@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>P+R Free Spaces - Warsaw</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>P+R Free Spaces - Warsaw</h1>
+      <p class="subtitle">Live availability fetched on page load</p>
+      <div class="toolbar">
+        <label class="visually-hidden" for="search-input">Search parkings</label>
+        <input id="search-input" class="search-input" type="search" placeholder="Search parking by name..." autocomplete="off" />
+        <button id="special-filter" class="filter-button" type="button">Focus: Wilanowska / Ursynow / Stoklosy</button>
+      </div>
+    </header>
+
+    <main>
+      <div id="status" class="status">Loading...</div>
+      <ul id="parking-list" class="parking-list" aria-live="polite"></ul>
+    </main>
+
+    <!-- Put your API key in config.js as: window.WARSAW_API_KEY = "..."; -->
+    <script src="config.js"></script>
+    <script src="app.js" type="module"></script>
+  </body>
+  </html>
+

@@ -1,0 +1,10 @@
+# Local API key file (keep out of version control)
+config.js
+
+# OS/IDE junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+
